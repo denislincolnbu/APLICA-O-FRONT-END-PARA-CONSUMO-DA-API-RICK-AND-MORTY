@@ -1,0 +1,79 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0; /* Cor de fundo suave */
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #212121; /* Cor escura do tema */
+    color: #00ff00; /* Destaque verde (típico do tema) */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Container principal dos cards (Grid Layout para responsividade) */
+#characters-container {
+    display: grid;
+    /* Colunas responsivas: mínimo de 300px por coluna */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo do Card de Personagem (Criado via JS) */
+.character-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    text-align: center;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+}
+
+.character-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-details {
+    padding: 15px;
+}
+
+.card-details h2 {
+    color: #007bff; /* Título */
+    margin-bottom: 5px;
+}
+
+/* Estilos para o Status */
+.status-alive {
+    color: green;
+    font-weight: bold;
+}
+
+.status-dead {
+    color: red;
+    font-weight: bold;
+}
+
+.status-unknown {
+    color: orange;
+    font-weight: bold;
+}
+
+/* Você deve complementar este CSS para a nota máxima (layout organizado, estética coerente) */
